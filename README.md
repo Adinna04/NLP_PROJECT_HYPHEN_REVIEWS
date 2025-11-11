@@ -1,12 +1,12 @@
-🧠 Product Review Analysis using NLP — Hyphen Sunscreen SPF 50
-📘 Overview
+Product Review Analysis using NLP — Hyphen Sunscreen SPF 50
+Overview
 
 This project performs a complete end-to-end Natural Language Processing (NLP) pipeline on customer reviews scraped from Hyphen’s product page
 .
 It extracts reviews, cleans and translates them, performs syntactic and semantic analysis, identifies sentiments, summarizes opinions, and generates simulated Q&A insights automatically.
 
-⚙️ Project Workflow
-🔹 Phase 1 — Data Scraping
+Project Workflow
+Phase 1 — Data Scraping
 
 Goal: Collect all product reviews from the website.
 
@@ -22,7 +22,7 @@ Extracts each review’s text and saves it as hyphen_reviews.csv.
 
 Output File: hyphen_reviews.csv
 
-🔹 Phase 2 — Language Identification & Translation
+Phase 2 — Language Identification & Translation
 
 Goal: Detect the language of each review and translate to English.
 
@@ -38,7 +38,7 @@ Append language codes and translated text.
 
 Output File: hyphen_reviews_translated.csv
 
-🔹 Phase 3 — Data Cleaning & Normalization
+Phase 3 — Data Cleaning & Normalization
 
 Goal: Clean and preprocess the reviews for NLP tasks.
 
@@ -56,7 +56,7 @@ Lemmatize tokens to their root form.
 
 Output File: hyphen_reviews_cleaned.csv
 
-🔹 Phase 4 — Syntactic & Semantic Analysis
+Phase 4 — Syntactic & Semantic Analysis
 
 Goal: Understand sentence structure using POS tagging.
 
@@ -72,7 +72,7 @@ Extraction of most common adjectives and verbs.
 
 Output File: pos_tag_distribution.csv
 
-🔹 Phase 5 — Information Extraction (NER + Vectorization)
+Phase 5 — Information Extraction (NER + Vectorization)
 
 Goal: Identify entities and represent text numerically.
 
@@ -96,7 +96,7 @@ bow_matrix.csv
 
 tfidf_matrix.csv
 
-🔹 Phase 6 — Sentiment Analysis (Classical Approach)
+Phase 6 — Sentiment Analysis (Classical Approach)
 
 Goal: Detect review sentiment using lexicon-based methods.
 
@@ -120,7 +120,7 @@ sentences_with_scores.csv
 
 lexicon_sentiment_distribution.png
 
-🔹 Phase 7 — Review Summarization
+Phase 7 — Review Summarization
 
 Goal: Summarize reviews using clustering.
 
@@ -136,7 +136,7 @@ Pick the most representative review per cluster (closest to centroid).
 
 Output File: review_summaries.csv
 
-🔹 Phase 8 — Simulated Q&A Generation
+Phase 8 — Simulated Q&A Generation
 
 Goal: Automatically generate answers to common user queries.
 
@@ -152,7 +152,7 @@ Combine them with sentiment data to create an AI-like answer summary.
 
 Output File: simulated_qa.csv
 
-📁 Output Files Summary
+Output Files Summary
 Phase	Output File	Description
 1	hyphen_reviews.csv	Raw scraped reviews
 2	hyphen_reviews_translated.csv	Language-tagged & translated reviews
@@ -165,7 +165,7 @@ Phase	Output File	Description
 6	lexicon_sentiment_distribution.png	Sentiment chart
 7	review_summaries.csv	Cluster-based representative summaries
 8	simulated_qa.csv	Automated Q&A responses
-🧩 Dependencies
+Dependencies
 
 Install all dependencies before running scripts:
 
@@ -177,7 +177,7 @@ Download required NLP models:
 
 python -m spacy download en_core_web_sm
 
-▶️ How to Run
+▶How to Run
 
 Each phase can be executed independently in sequence:
 
@@ -193,7 +193,7 @@ python 8_simulated_qa.py
 
 Alternatively, you can run them in one combined notebook or script (as you have written).
 
-📊 Insights You Can Derive
+Insights You Can Derive
 
 Overall product sentiment (positive/negative ratio).
 
@@ -207,7 +207,7 @@ Cluster-based summaries of customer opinions.
 
 Question–Answer insights from actual user feedback.
 
-💡 Example Outputs
+Example Outputs
 
 Top Positive Sentence:
 
@@ -221,7 +221,7 @@ Example Q&A:
 Q: Is it suitable for all skin types?
 A: Based on 35 reviews, most users mentioned that it works well on oily and combination skin. 22 positive, 4 negative sentiments detected.
 
-🏁 Final Note
+Final Note
 
 This project demonstrates a complete NLP pipeline — from raw data collection to advanced text analytics and summarization — applied to real-world product reviews.
 It can be extended for any e-commerce platform, product comparison, or brand reputation analysis.
